@@ -1,0 +1,11 @@
+InvoiceId,UsageStartDate,UsageEndDate,ProductName,UsageType,Region,ResourceId,NetUnblendedCost,CurrencyCode,Tag_Environment,user:owner
+INV-001,2025-09-01T00:00:00Z,2025-09-01T01:00:00Z,Amazon EC2,BoxUsage:t3.small,us-east-1,i-0123456789abcdef0,12.34,USD,production,alice
+INV-001,2025-09-05T00:00:00Z,2025-09-05T01:00:00Z,Amazon S3,Storage:Standard,us-east-1,arn:aws:s3:::bucket1,4.56,USD,production,bob
+INV-002,2025-10-10T00:00:00Z,2025-10-10T01:00:00Z,Amazon EC2,BoxUsage:t3.medium,us-west-2,i-0fedcba9876543210,23.45,USD,staging,carol
+INV-002,2025-10-15T00:00:00Z,2025-10-15T01:00:00Z,AWS Lambda,Request,us-east-1,arn:aws:lambda:region:acct:function:fn1,0.78,USD,staging,dave
+INV-003,2025-11-01T00:00:00Z,2025-11-01T01:00:00Z,Amazon RDS,InstanceUsage:db.t3.micro,us-east-1,db-abc123,34.56,USD,production,eric
+INV-003,2025-11-03T00:00:00Z,2025-11-03T01:00:00Z,Amazon S3,PUT:Object,us-east-1,arn:aws:s3:::bucket2,1.23,USD,production,frank
+INV-003,2025-11-05T00:00:00Z,2025-11-05T01:00:00Z,Amazon EC2,BoxUsage:t3.large,us-east-1,i-0aaabbbcccddd,45.67,USD,production,alice
+INV-004,2025-10-20T00:00:00Z,2025-10-20T01:00:00Z,Amazon S3,Storage:Glacier,us-west-2,arn:aws:s3:::bucket3,8.90,USD,archive,gina
+INV-004,2025-09-20T00:00:00Z,2025-09-20T01:00:00Z,AWS Lambda,Request,us-east-1,arn:aws:lambda:region:acct:function:fn2,0.50,USD,production,bob
+INV-005,2025-11-10T00:00:00Z,2025-11-10T01:00:00Z,Amazon DynamoDB,ReadCapacityUnit,us-east-1,table/mytable,5.00,USD,production,hank

@@ -1,0 +1,81 @@
+:root{
+  --bg:#0b1020;
+  --card:#111833;
+  --muted:#9aa4bf;
+  --text:#e8ecf8;
+  --accent:#6aa1ff;
+  --accent-2:#8ef2c6;
+  --danger:#ff6b6b;
+  --border:#1c2447;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;background:linear-gradient(180deg,#0b1020,#0a0e1a);color:var(--text);font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--border);backdrop-filter:saturate(120%) blur(6px);position:sticky;top:0;background:#0b1020e6;z-index:10}
+.brand{font-weight:700;letter-spacing:.5px}
+.nav a{color:var(--muted);text-decoration:none;margin:0 10px}
+.nav a.active{color:var(--accent)}
+.btn{appearance:none;border:1px solid var(--border);background:var(--card);color:var(--text);padding:10px 14px;border-radius:10px;font-weight:600;cursor:pointer;transition:all .2s}
+.btn:hover{transform:translateY(-1px);border-color:var(--accent)}
+.btn.primary{background:linear-gradient(135deg,var(--accent),#547bff);border-color:transparent}
+.btn.danger{background:linear-gradient(135deg,var(--danger),#ff3b59);border-color:transparent}
+.card{background:linear-gradient(180deg,#111833 0%, #0f1730 100%);border:1px solid var(--border);border-radius:16px;padding:22px;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.grid{display:grid;gap:20px}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:900px){.grid-2{grid-template-columns:1fr}}
+
+.form{display:grid;gap:12px}
+.input{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:#0f162e;color:var(--text)}
+.input:focus{outline:none;border-color:var(--accent)}
+.helper{color:var(--muted);font-size:12px}
+
+.table{width:100%;border-collapse:separate;border-spacing:0 8px}
+.table th,.table td{padding:12px 14px;text-align:left}
+.row{background:#0f162e;border:1px solid var(--border);border-radius:12px}
+.kpi{display:flex;flex-direction:column;gap:6px}
+.kpi .value{font-size:24px;font-weight:800}
+.kpi .label{color:var(--muted);font-size:12px}
+.hero{display:flex;align-items:center;justify-content:center;height:calc(100vh - 64px)}
+.hero .card{max-width:460px;width:100%}
+.badge{font-size:12px;padding:4px 8px;border:1px solid var(--border);border-radius:999px;color:var(--muted)}
+
+/* Layout: sidebar + main */
+.app-layout{display:flex;min-height:100vh}
+.sidebar{width:220px;flex:0 0 220px;background:linear-gradient(180deg,#0f2740,#0c1b2e);padding:28px 18px;display:flex;flex-direction:column;gap:18px;border-right:1px solid rgba(255,255,255,0.03)}
+.sidebar .brand{color:#fff;font-weight:800;font-size:18px}
+.sidebar nav{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.sidebar a, .sidebar button{color:var(--muted);text-decoration:none;padding:10px 12px;border-radius:10px;display:block;text-align:left}
+.sidebar a.active{background:rgba(255,255,255,0.03);color:var(--accent)}
+.app-main{flex:1;padding:28px;min-height:100vh;overflow:auto}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.topbar .date{color:var(--muted)}
+.avatar{width:40px;height:40px;border-radius:999px;background:linear-gradient(135deg,#274c7c,#6aa1ff);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+
+/* Make container full-width when inside app-main so pages can use full screen */
+.app-main .container{max-width:none;margin:0;padding:0}
+.app-main .container > .card{width:100%;box-shadow:none;border-radius:12px}
+
+/* KPI grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media (max-width:900px){.grid-3,.grid-4{grid-template-columns:1fr}}
+
+/* Card tweaks for dashboard */
+.card.huge{padding:26px;border-radius:14px}
+.stat-row{display:flex;gap:12px;align-items:center}
+.stat-row .icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.03);margin-right:12px}
+
+/* Recent uploads table style */
+.table.recent th,.table.recent td{padding:12px 16px}
+.table.recent .row{background:transparent;border:1px solid rgba(255,255,255,0.03);border-radius:8px;padding:8px}
+
+/* small helper */
+.small{font-size:13px;color:var(--muted)}
+
+/* ensure full height cards for layout sections */
+.app-main .full-height{min-height:calc(100vh - 140px)}
+
+/* End of additions */
